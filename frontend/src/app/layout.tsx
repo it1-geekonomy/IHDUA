@@ -33,8 +33,12 @@ export const metadata: Metadata = {
       "IHDUA drives rural development through women empowerment, education, skill training, healthcare and sustainable initiatives to build stronger communities.",
   },
   icons: {
-    icon: [{ url: "/IHDUAFavicon.png", type: "image/png", sizes: "192x192" }],
-    apple: "/IHDUAFavicon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/ihdua-round.png", type: "image/png", sizes: "57x55" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/ihdua-round.png",
   },
   verification: {
     google: "cVAeI4-En42VZGxDQWujlmDq3HZkOr73xtIlTnBJdhE",
