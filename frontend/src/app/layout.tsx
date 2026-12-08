@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     icon: [{ url: "/IHDUAFavicon.png", type: "image/png", sizes: "192x192" }],
     apple: "/IHDUAFavicon.png",
   },
+  verification: {
+    google: "cVAeI4-En42VZGxDQWujlmDq3HZkOr73xtIlTnBJdhE",
+  },
 };
 
 function cookieSaysKannada(googtrans: string | undefined, pref: string | undefined): boolean {
