@@ -21,7 +21,7 @@ export function FooterLegalBar() {
           <a
             href="https://thegeekonomy.com/"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener noreferrer nofollow"
             className="order-2 self-center text-center text-[#00191B] transition-opacity hover:opacity-80 lg:order-2 lg:self-auto"
           >
             <Typography variant="body-sm" className="font-regular font-figtree">
