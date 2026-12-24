@@ -1,5 +1,6 @@
-import { openApiSpec } from "@/lib/openapi";
+// import { openApiSpec } from "@/lib/openapi";
 
 export function GET() {
-  return Response.json(openApiSpec);
+  // return Response.json(openApiSpec);
+  return new Response(null, { status: 404 });
 }

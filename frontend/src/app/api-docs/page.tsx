@@ -1,15 +1,17 @@
-import type { Metadata } from "next";
-import { SwaggerDocs } from "./SwaggerDocs";
+import { notFound } from "next/navigation";
+// import type { Metadata } from "next";
+// import { SwaggerDocs } from "./SwaggerDocs";
 
-export const metadata: Metadata = {
-  title: "API Docs | IHDUA",
-  robots: { index: false, follow: false },
-};
+// export const metadata: Metadata = {
+//   title: "API Docs | IHDUA",
+//   robots: { index: false, follow: false },
+// };
 
 export default function ApiDocsPage() {
-  return (
-    <main className="min-h-screen bg-white">
-      <SwaggerDocs />
-    </main>
-  );
+  notFound();
+  // return (
+  //   <main className="min-h-screen bg-white">
+  //     <SwaggerDocs />
+  //   </main>
+  // );
 }
