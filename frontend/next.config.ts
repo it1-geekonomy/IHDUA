@@ -23,6 +23,62 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ["lucide-react", "framer-motion", "gsap"],
   },
+  async redirects() {
+    const hop = (source: string, destination: string) => [
+      { source, destination, permanent: true },
+    ];
+
+    return [
+      ...hop("/previous-projects/health-hygiene", "/health"),
+      ...hop("/rural-education/leadership-human-values", "/education"),
+      ...hop("/organic-farming/organic-pesticides-how-to-make-them", "/farmers"),
+      ...hop("/Initiative/rural-education", "/education"),
+      ...hop("/Initiative/previous-projects", "/"),
+      ...hop("/rural-education/mullur-school-mysuru", "/education"),
+      ...hop("/privacy", "/privacy-policy"),
+      ...hop("/organic-farming/indian-organic-manure-vermicompost", "/farmers"),
+      ...hop("/model-village/increase-the-green-cover", "/increase-the-green-cover"),
+      ...hop("/women-empowerment/microfinance-initiatives", "/micro-finance-initiative"),
+      ...hop("/terms-condition", "/terms-and-conditions"),
+      ...hop(
+        "/organic-farming/indian-organic-manure-a-sustainable-and-eco-friendly-option-for-crop-production",
+        "/farmers",
+      ),
+      ...hop("/women-empowerment/vocational-trainings", "/skills-and-employment"),
+      ...hop("/blog/products", "/blog"),
+      ...hop("/Initiative/women-empowerment", "/women-empowerment"),
+      ...hop("/about-us", "/about"),
+      ...hop("/organic-farming/goshala", "/farmers"),
+      ...hop("/organic-farming/organic-vegetable-cultivation", "/farmers"),
+      ...hop("/previous-projects/women-empowerment", "/women-empowerment"),
+      ...hop("/rural-education/adarsha-academy-krs", "/adarsha-academy"),
+      ...hop("/programs-and-initiatives", "/programmes"),
+      ...hop("/organic-farming/organic-pesticides-what-they-are-and-why-to-use-them", "/farmers"),
+      ...hop("/rural-education/youth-empowerment", "/youth"),
+      ...hop("/rural-education/leadership-human-values/feed", "/education"),
+      ...hop("/Initiative/previous-projects/feed", "/"),
+      ...hop("/blog-posts", "/blog"),
+      ...hop("/home", "/"),
+      ...hop("/model-village/increase-the-green-cover/feed", "/increase-the-green-cover"),
+      ...hop("/Initiative/organic-farming", "/farmers"),
+      ...hop("/donor-refund-policy", "/donate"),
+      {
+        source: "/wp-content/uploads/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/wp-content/plugins/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/wp-includes/js/wp-emoji-release.min.js",
+        destination: "/",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     if (!isProd) return [];
     return [
