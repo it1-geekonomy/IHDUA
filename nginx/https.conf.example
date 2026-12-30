@@ -17,5 +17,6 @@ server {
 
     add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
 
+    include /etc/nginx/conf.d/ihdua-301-redirects.inc;
     include /etc/nginx/conf.d/ihdua-proxy.inc;
 }
